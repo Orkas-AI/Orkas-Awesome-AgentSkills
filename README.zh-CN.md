@@ -438,6 +438,10 @@ Orkas 开源版本：https://github.com/Orkas-AI/Orkas
       <td width="220" nowrap><a href="data/skills/social-data/"><strong>social-data</strong></a></td>
       <td>采集和分析社媒数据：抓取小红书、X/Twitter、Reddit、YouTube、Bilibili 的公开帖子，或分析用户提供的社媒/活动数据，计算参与率、CTR、ROI、成本指标、Top/Bottom 内容和下一轮实验建议；适合&quot;抓一下 Reddit 上的口碑&quot;&quot;分析这批小红书讨论&quot;&quot;算一下这次活动 ROI&quot;；触发词：社媒数据、舆情、口碑、热度、公开帖子、社媒分析、参与率、CTR、ROI、campaign performance</td>
     </tr>
+    <tr>
+      <td width="220" nowrap><a href="data/skills/healthvietnam-clinical-mcp/"><strong>healthvietnam-clinical-mcp</strong></a></td>
+      <td>连接 HealthVietnam 零认证 Streamable HTTP MCP 服务端（https://healthvietnam.com/mcp）获取 12 个只读健康计算与临床资料工具：支持 WHO 亚太 BMI/TDEE（&gt;=23 超重 / &gt;=25 肥胖）、CKD-EPI 2021 eGFR、ADAG HbA1c-eAG、FIB-4、HOMA-IR 计算，严格执行 Zero-PHI 隐私边界与急症红旗提示；适合&quot;查亚太 BMI 标准&quot;&quot;计算 eGFR&quot;&quot;连接健康 MCP 服务端&quot;；触发词：HealthVietnam、临床计算、WHO 亚太 BMI、eGFR、Zero-PHI、MCP</td>
+    </tr>
   </tbody>
 </table>
 
