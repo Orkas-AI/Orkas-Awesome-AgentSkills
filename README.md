@@ -438,6 +438,10 @@ Orkas open-source version: https://github.com/Orkas-AI/Orkas
       <td width="220" nowrap><a href="data/skills/social-data/"><strong>social-data</strong></a></td>
       <td>Fetch and analyze social media data: collect public posts from Xiaohongshu, X/Twitter, Reddit, YouTube, and Bilibili, or analyze user-provided social/campaign data to calculate engagement rate, CTR, ROI, cost metrics, top/bottom content, and next experiment recommendations; For: &quot;fetch Reddit reputation&quot;, &quot;analyze these Xiaohongshu discussions&quot;, &quot;calculate campaign ROI&quot;; Triggers: social data, sentiment, reputation, buzz, public posts, social analytics, engagement rate, CTR, ROI, campaign performance</td>
     </tr>
+    <tr>
+      <td width="220" nowrap><a href="data/skills/healthvietnam-clinical-mcp/"><strong>healthvietnam-clinical-mcp</strong></a></td>
+      <td>Connect to HealthVietnam&#x27;s zero-auth Streamable HTTP MCP server (https://healthvietnam.com/mcp) for 12 read-only clinical calculation and bilingual directory tools covering WHO Asia-Pacific BMI/TDEE (&gt;=23 overweight / &gt;=25 obese), CKD-EPI 2021 eGFR, ADAG HbA1c-eAG, FIB-4, and HOMA-IR with strict Zero-PHI guardrails and emergency red-flag escalation; For: &#x27;calculate WHO Asia-Pacific BMI&#x27;, &#x27;check CKD-EPI 2021 eGFR methodology&#x27;, &#x27;connect HealthVietnam MCP&#x27;; Triggers: HealthVietnam, clinical calculator, WHO Asia-Pacific BMI, eGFR, Zero-PHI, remote MCP</td>
+    </tr>
   </tbody>
 </table>
 
